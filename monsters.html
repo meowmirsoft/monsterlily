@@ -1,0 +1,519 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Monster Lily — Monsters</title>
+    <meta name="description" content="Every monster in Monster Lily — where they appear, their stats, and their abilities."/>
+    <meta name="robots" content="index, follow" />
+    <link rel="canonical" href="https://www.monsterlily.com/monsters.html" />
+
+    <meta property="og:type" content="article" />
+    <meta property="og:site_name" content="Monster Lily" />
+    <meta property="og:title" content="Monster Lily — Monsters" />
+    <meta property="og:description" content="Every monster in Monster Lily — where they appear, their stats, and their abilities." />
+    <meta property="og:url" content="https://www.monsterlily.com/monsters.html" />
+    <meta property="og:image" content="https://www.monsterlily.com/media/monsterlily.png" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Monster Lily — Monsters" />
+    <meta name="twitter:description" content="Every monster in Monster Lily — where they appear, their stats, and their abilities." />
+    <meta name="twitter:image" content="https://www.monsterlily.com/media/monsterlily.png" />
+
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles-v2.css">
+    <link rel="icon" href="/favicon.ico" sizes="any">
+    <style>
+        .monster-grid { display: flex; flex-wrap: wrap; justify-content: center; gap: 1em; width: 90%; margin: 1em auto; }
+        .monster-card { color: #cccccc; border: 0.15em solid #666666; font-family: 'Georgia', serif; padding: 0.4em 1em 1em 1em;
+                        width: 20em; font-size: 1.2em; box-sizing: border-box; }
+        .monster-card .contact-heading { margin: 0.6em 0 0.1em 0; font-size: 1.3em; }
+        .monster-card .depth { color: #ffd541; font-family: 'Courier New', monospace; }
+        .monster-card .desc { font-style: italic; margin: 0.6em 0; line-height: 1.4; }
+        .monster-card table.stats { margin: 0.4em auto; border-collapse: collapse; font-family: 'Courier New', monospace; }
+        .monster-card table.stats th, .monster-card table.stats td { border: 1px solid #444444; padding: 0.2em 0.7em; }
+        .monster-card table.stats th { color: #9370DB; }
+        .monster-card table.stats td { white-space: nowrap; }
+        .monster-card .extra { margin: 0.4em 0; }
+        .monster-card ul.abilities { list-style: none; padding: 0; margin: 0.4em 0 0 0; }
+        .monster-card ul.abilities li, .monster-card ul.abilities div { text-align: left; }
+        .monster-card ul.abilities li { margin: 0.5em 0; }
+        .monster-card .ab-name { color: #9370DB; }
+        .monster-card .ab-type { color: #999999; font-size: 0.9em; }
+        .monster-card .ab-line { margin-left: 1em; }
+        .monster-card hr.divider { width: 100%; height: 1px; background: #444444; margin: 0.6em 0 0 0; }
+        .monster-card .ab-dmg { color: #e05050; }
+        .intro { text-align: center; padding: 0.5em 1em; }
+        em { font-style: normal; }
+        em.red { color: #e05050; } em.purple { color: #b070e0; } em.fire { color: #ff8c1a; }
+        em.hp { color: #ff6fb5; } em.yellow { color: #e0d050; }
+        @media (max-width: 480px) { .monster-card { width: 95%; } }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="spacer-top"></div>
+        
+        <header class="logo">
+            <h1>Monsters</h1>
+        </header>
+        
+        <div class="small-spacer"></div>
+        <div class="tagline-top">Deeply Tactical ASCII Dungeon-Crawler</div>
+        <div class="notice-banner">
+          💀 <a href="https://store.steampowered.com/app/4135810/Monster_Lily" target="_blank" rel="noopener">AVAILABLE NOW ON STEAM</a> 💀
+        </div>
+        <hr/>
+        
+        <nav class="navigation">
+            <a href="index.html">Home</a> | 
+            <a href="system.html">System</a> | 
+            <a href="guide.html">Guide</a> | 
+            <a href="monsters.html">Monsters</a> |
+            <a href="video.html">Video</a> |
+            <a href="notebook.html">Notebook</a> |
+            <a href="studio.html">Studio</a>
+        </nav>
+        
+        <hr/>
+
+        <section class="blog-posts-section">
+            <div class="contact-content intro">Here are the Monsters of Monster Lily, well most of them anyway! <strong>Many spoilers herein!</strong></div>
+            <div class="monster-grid">
+                <div class="monster-card">
+                    <h2 class="contact-heading">Snake</h2>
+                    <div class="depth">Floors 1&ndash;6</div>
+                    <div class="desc">A venomous serpent. Its bite transmits <em class="purple">poison</em>.</div>
+                    <table class="stats">
+                        <tr><th>HP</th><th>ATK</th><th>AC</th><th>HIT</th></tr>
+                        <tr><td>7</td><td>[1,4]</td><td>1</td><td>1</td></tr>
+                    </table>
+                    
+                    <hr class="divider"/><ul class="abilities"><li><b class="ab-name">Venomous Bite</b> <i class="ab-type">On hit</i><div class="ab-line">Poison.</div></li></ul>
+                </div>
+                <div class="monster-card">
+                    <h2 class="contact-heading">Moon</h2>
+                    <div class="depth">Floors 1&ndash;6</div>
+                    <div class="desc">A reverse-flying bird. Resembles a woman's rear. Can fly.</div>
+                    <table class="stats">
+                        <tr><th>HP</th><th>ATK</th><th>AC</th><th>HIT</th></tr>
+                        <tr><td>6</td><td>[2,3]</td><td>1</td><td>3</td></tr>
+                    </table>
+                    
+                    
+                </div>
+                <div class="monster-card">
+                    <h2 class="contact-heading">Bat</h2>
+                    <div class="depth">Floors 1&ndash;7</div>
+                    <div class="desc">A big ugly motherfucker. Can fly.<em class="red"> Its movement is fast.</em></div>
+                    <table class="stats">
+                        <tr><th>HP</th><th>ATK</th><th>AC</th><th>HIT</th></tr>
+                        <tr><td>6</td><td>[2,4]</td><td>5</td><td>0</td></tr>
+                    </table>
+                    
+                    
+                </div>
+                <div class="monster-card">
+                    <h2 class="contact-heading">Strong Fat</h2>
+                    <div class="depth">Floors 2&ndash;9</div>
+                    <div class="desc">A masked grappler. Muscular and fat.<em class="yellow"> Its attacks are sluggish.</em></div>
+                    <table class="stats">
+                        <tr><th>HP</th><th>ATK</th><th>AC</th><th>HIT</th></tr>
+                        <tr><td>50</td><td>[8,12]</td><td>2</td><td>3</td></tr>
+                    </table>
+                    
+                    <hr class="divider"/><ul class="abilities"><li><b class="ab-name">Belly Suplex</b> <i class="ab-type">Melee</i><div class="ab-line">Throw.</div></li></ul>
+                </div>
+                <div class="monster-card">
+                    <h2 class="contact-heading">Qarinah</h2>
+                    <div class="depth">Floors 2&ndash;9</div>
+                    <div class="desc">A pretty Hanwu girl wandering the dungeon. Her touch is <em class="hp">arousing</em>.</div>
+                    <table class="stats">
+                        <tr><th>HP</th><th>ATK</th><th>AC</th><th>HIT</th></tr>
+                        <tr><td>21</td><td>[1,4]</td><td>3</td><td>4</td></tr>
+                    </table>
+                    
+                    <hr class="divider"/><ul class="abilities"><li><b class="ab-name">Touch</b> <i class="ab-type">On hit</i><div class="ab-line">Arousal.</div></li><li><b class="ab-name">Zombify</b> <i class="ab-type">Melee</i><div class="ab-line">Brain death awaits.</div></li></ul>
+                </div>
+                <div class="monster-card">
+                    <h2 class="contact-heading">Stinger</h2>
+                    <div class="depth">Floors 2&ndash;10</div>
+                    <div class="desc">A large scorpion with a spear-like tail. Moons keep them as pets.</div>
+                    <table class="stats">
+                        <tr><th>HP</th><th>ATK</th><th>AC</th><th>HIT</th></tr>
+                        <tr><td>10</td><td>[3,5]</td><td>1</td><td>2</td></tr>
+                    </table>
+                    
+                    
+                </div>
+                <div class="monster-card">
+                    <h2 class="contact-heading">Kobold</h2>
+                    <div class="depth">Floors 2&ndash;10</div>
+                    <div class="desc">Ugly dog-faced beast. They enjoy torturing cats.</div>
+                    <table class="stats">
+                        <tr><th>HP</th><th>ATK</th><th>AC</th><th>HIT</th></tr>
+                        <tr><td>15</td><td>[3,5]</td><td>2</td><td>1</td></tr>
+                    </table>
+                    
+                    
+                </div>
+                <div class="monster-card">
+                    <h2 class="contact-heading">Cordella</h2>
+                    <div class="depth">Floors 3&ndash;10</div>
+                    <div class="desc">Veiled from touch. Her dolls murder strangers.</div>
+                    <table class="stats">
+                        <tr><th>HP</th><th>ATK</th><th>AC</th><th>HIT</th></tr>
+                        <tr><td>10</td><td>[1,2]</td><td>3</td><td>1</td></tr>
+                    </table>
+                    
+                    <hr class="divider"/><ul class="abilities"><li><b class="ab-name">Dolls</b> <i class="ab-type">Ranged</i><div class="ab-line">Companion dolls.</div></li></ul>
+                </div>
+                <div class="monster-card">
+                    <h2 class="contact-heading">Slime Girl</h2>
+                    <div class="depth">Floors 3&ndash;10</div>
+                    <div class="desc">A cute Hanwu girl but she's made of goo! Her goop is <em class="yellow">infectious</em>.</div>
+                    <table class="stats">
+                        <tr><th>HP</th><th>ATK</th><th>AC</th><th>HIT</th></tr>
+                        <tr><td>16</td><td>[1,4]</td><td>3</td><td>2</td></tr>
+                    </table>
+                    <div class="extra">Fast+ Regen</div>
+                    <hr class="divider"/><ul class="abilities"><li><b class="ab-name">Slimy Touch</b> <i class="ab-type">On hit</i><div class="ab-line">Rash.</div></li></ul>
+                </div>
+                <div class="monster-card">
+                    <h2 class="contact-heading">Healer</h2>
+                    <div class="depth">Floors 3&ndash;10</div>
+                    <div class="desc">A beautiful, fox-like healer.<em class="yellow"> Its attacks are sluggish.</em></div>
+                    <table class="stats">
+                        <tr><th>HP</th><th>ATK</th><th>AC</th><th>HIT</th></tr>
+                        <tr><td>10</td><td>[1,2]</td><td>3</td><td>0</td></tr>
+                    </table>
+                    
+                    <hr class="divider"/><ul class="abilities"><li><b class="ab-name">Growth Spurt</b> <i class="ab-type">Ranged</i><div class="ab-line">Cures erectile problems.</div></li><li><b class="ab-name">Soothe</b> <i class="ab-type">Ranged</i><div class="ab-line">Heals an ally.</div></li></ul>
+                </div>
+                <div class="monster-card">
+                    <h2 class="contact-heading">Goodboye</h2>
+                    <div class="depth">Floors 3&ndash;10</div>
+                    <div class="desc">A dangerous breed of heart eating dogs.<em class="red"> Its movement is fast.</em></div>
+                    <table class="stats">
+                        <tr><th>HP</th><th>ATK</th><th>AC</th><th>HIT</th></tr>
+                        <tr><td>15</td><td>[3,5]</td><td>3</td><td>1</td></tr>
+                    </table>
+                    
+                    <hr class="divider"/><ul class="abilities"><li><b class="ab-name">Guard</b> <i class="ab-type">Self</i><div class="ab-line">Stands watch.</div></li></ul>
+                </div>
+                <div class="monster-card">
+                    <h2 class="contact-heading">Doll</h2>
+                    <div class="depth">Summoned by Cordella</div>
+                    <div class="desc">Companion doll modeled after a girl from a popular Hanwu cartoon. <em class="red">Cannot naturally regenerate.</em></div>
+                    <table class="stats">
+                        <tr><th>HP</th><th>ATK</th><th>AC</th><th>HIT</th></tr>
+                        <tr><td>1</td><td>[1,1]</td><td>0</td><td>12</td></tr>
+                    </table>
+                    <div class="extra">No Regen</div>
+                    
+                </div>
+                <div class="monster-card">
+                    <h2 class="contact-heading">Ur-Vine</h2>
+                    <div class="depth">Floors 4&ndash;11</div>
+                    <div class="desc">Primordial plant horror. Its vines reach with disturbing intent. <em class="red">Hard to hit.</em></div>
+                    <table class="stats">
+                        <tr><th>HP</th><th>ATK</th><th>AC</th><th>HIT</th></tr>
+                        <tr><td>50</td><td>[2,4]</td><td>15</td><td>4</td></tr>
+                    </table>
+                    <div class="extra">Fast Regen</div>
+                    <hr class="divider"/><ul class="abilities"><li><b class="ab-name">Thorns</b> <i class="ab-type">Melee</i><div class="ab-line">Bind.</div></li></ul>
+                </div>
+                <div class="monster-card">
+                    <h2 class="contact-heading">Ahegao</h2>
+                    <div class="depth">Floors 7&ndash;14</div>
+                    <div class="desc">A giant, floating head. Cross-eyed and <em class="purple">Nearly blind</em>. Can fly.</div>
+                    <table class="stats">
+                        <tr><th>HP</th><th>ATK</th><th>AC</th><th>HIT</th></tr>
+                        <tr><td>60</td><td>[5,8]</td><td>7</td><td>6</td></tr>
+                    </table>
+                    
+                    
+                </div>
+                <div class="monster-card">
+                    <h2 class="contact-heading">Mimic</h2>
+                    <div class="depth">Floors 7&ndash;14</div>
+                    <div class="desc">A dangerous shapeshifter. Likes to sip from juice holes.</div>
+                    <table class="stats">
+                        <tr><th>HP</th><th>ATK</th><th>AC</th><th>HIT</th></tr>
+                        <tr><td>50</td><td>[2,6]</td><td>8</td><td>4</td></tr>
+                    </table>
+                    
+                    <hr class="divider"/><ul class="abilities"><li><b class="ab-name">Tongue Slurp</b> <i class="ab-type">Melee</i><div class="ab-line">Inflicts <em class="red">weakness</em>.</div></li></ul>
+                </div>
+                <div class="monster-card">
+                    <h2 class="contact-heading">Zombie</h2>
+                    <div class="depth">Floors 8&ndash;15</div>
+                    <div class="desc">The soulless remains of a Qarinah's plaything.<em class="yellow"> Its attacks are sluggish.</em> <em class="red">Cannot naturally regenerate.</em></div>
+                    <table class="stats">
+                        <tr><th>HP</th><th>ATK</th><th>AC</th><th>HIT</th></tr>
+                        <tr><td>40</td><td>[10,13]</td><td>3</td><td>5</td></tr>
+                    </table>
+                    <div class="extra">No Regen</div>
+                    
+                </div>
+                <div class="monster-card">
+                    <h2 class="contact-heading">Heavy Champion</h2>
+                    <div class="depth">Floors 9&ndash;16</div>
+                    <div class="desc">Orange trunks, burning eyes. The bare chested master of the burning lariat.</div>
+                    <table class="stats">
+                        <tr><th>HP</th><th>ATK</th><th>AC</th><th>HIT</th></tr>
+                        <tr><td>70</td><td>[7,10]</td><td>9</td><td>5</td></tr>
+                    </table>
+                    
+                    <hr class="divider"/><ul class="abilities"><li><b class="ab-name">Blink</b> <i class="ab-type">Ranged</i><div class="ab-line">Teleport.</div></li><li><b class="ab-name">Belly Suplex</b> <i class="ab-type">Melee</i><div class="ab-line">Throw.</div></li></ul>
+                </div>
+                <div class="monster-card">
+                    <h2 class="contact-heading">Ghoul</h2>
+                    <div class="depth">Floors 9&ndash;16</div>
+                    <div class="desc">A death spirit. Can slip through walls. Can fly.</div>
+                    <table class="stats">
+                        <tr><th>HP</th><th>ATK</th><th>AC</th><th>HIT</th></tr>
+                        <tr><td>50</td><td>[6,10]</td><td>7</td><td>5</td></tr>
+                    </table>
+                    
+                    
+                </div>
+                <div class="monster-card">
+                    <h2 class="contact-heading">Succufaerie</h2>
+                    <div class="depth">Floors 11&ndash;19</div>
+                    <div class="desc">Tiny temptress. Can fly.</div>
+                    <table class="stats">
+                        <tr><th>HP</th><th>ATK</th><th>AC</th><th>HIT</th></tr>
+                        <tr><td>10</td><td>[1,3]</td><td>7</td><td>3</td></tr>
+                    </table>
+                    
+                    <hr class="divider"/><ul class="abilities"><li><b class="ab-name">Blow Kiss</b> <i class="ab-type">Ranged</i><div class="ab-line">Stimulates a wild monster.</div></li><li><b class="ab-name">Sin Whisper</b> <i class="ab-type">Ranged</i><div class="ab-line">Pierces deep into your soul.</div><div class="ab-line ab-dmg">1&ndash;6 damage.</div></li></ul>
+                </div>
+                <div class="monster-card">
+                    <h2 class="contact-heading">Dreadnut</h2>
+                    <div class="depth">Floors 12&ndash;19</div>
+                    <div class="desc">A head of a colossal god's pecker. It sits on wheels. Stiffens on demand.</div>
+                    <table class="stats">
+                        <tr><th>HP</th><th>ATK</th><th>AC</th><th>HIT</th></tr>
+                        <tr><td>45</td><td>[6,9]</td><td>7</td><td>7</td></tr>
+                    </table>
+                    <div class="extra">Fast+ Regen</div>
+                    <hr class="divider"/><ul class="abilities"><li><b class="ab-name">Harden</b> <i class="ab-type">Self</i><div class="ab-line">Brief invulnerability.</div></li></ul>
+                </div>
+                <div class="monster-card">
+                    <h2 class="contact-heading">Naga</h2>
+                    <div class="depth">Floors 12&ndash;19</div>
+                    <div class="desc">Snake humanoid. All-female, at least by Naga standards.</div>
+                    <table class="stats">
+                        <tr><th>HP</th><th>ATK</th><th>AC</th><th>HIT</th></tr>
+                        <tr><td>35</td><td>[4,6]</td><td>7</td><td>4</td></tr>
+                    </table>
+                    <div class="extra">Fast Regen</div>
+                    
+                </div>
+                <div class="monster-card">
+                    <h2 class="contact-heading">Lamia</h2>
+                    <div class="depth">Floors 13&ndash;20</div>
+                    <div class="desc">Mother of serpents and slime.</div>
+                    <table class="stats">
+                        <tr><th>HP</th><th>ATK</th><th>AC</th><th>HIT</th></tr>
+                        <tr><td>70</td><td>[10,13]</td><td>8</td><td>6</td></tr>
+                    </table>
+                    <div class="extra">Fast++ Regen</div>
+                    <hr class="divider"/><ul class="abilities"><li><b class="ab-name">Egg Lay</b> <i class="ab-type">Self</i><div class="ab-line">Lays a clutch of eggs.</div></li></ul>
+                </div>
+                <div class="monster-card">
+                    <h2 class="contact-heading">Salamander</h2>
+                    <div class="depth">Floors 13&ndash;21</div>
+                    <div class="desc">A towering red lizard with mammal appendages. Its sword burns with <em class="fire">flame</em>.</div>
+                    <table class="stats">
+                        <tr><th>HP</th><th>ATK</th><th>AC</th><th>HIT</th></tr>
+                        <tr><td>60</td><td>[6,10]</td><td>9</td><td>8</td></tr>
+                    </table>
+                    <div class="extra">Fast Regen</div>
+                    <hr class="divider"/><ul class="abilities"><li><b class="ab-name">Tar Spit</b> <i class="ab-type">Ranged</i><div class="ab-line">Binds a target.</div></li><li><b class="ab-name">Burning</b> <i class="ab-type">On hit</i><div class="ab-line"><em class="fire">Fire</em> damage.</div></li></ul>
+                </div>
+                <div class="monster-card">
+                    <h2 class="contact-heading">Naga Bard</h2>
+                    <div class="depth">Floors 14&ndash;21</div>
+                    <div class="desc">Elite unit of the Nagas. He sings with a smile.</div>
+                    <table class="stats">
+                        <tr><th>HP</th><th>ATK</th><th>AC</th><th>HIT</th></tr>
+                        <tr><td>80</td><td>[9,13]</td><td>10</td><td>8</td></tr>
+                    </table>
+                    <div class="extra">Fast Regen</div>
+                    <hr class="divider"/><ul class="abilities"><li><b class="ab-name">War Song</b> <i class="ab-type">Self</i><div class="ab-line">Boosts Naga vitality.</div></li></ul>
+                </div>
+                <div class="monster-card">
+                    <h2 class="contact-heading">Centaur</h2>
+                    <div class="depth">Floors 14&ndash;21</div>
+                    <div class="desc">A human's body atop a horse bottom...</div>
+                    <table class="stats">
+                        <tr><th>HP</th><th>ATK</th><th>AC</th><th>HIT</th></tr>
+                        <tr><td>40</td><td>[6,8]</td><td>7</td><td>9</td></tr>
+                    </table>
+                    
+                    <hr class="divider"/><ul class="abilities"><li><b class="ab-name">Spit Iron</b> <i class="ab-type">Ranged</i><div class="ab-line ab-dmg">6&ndash;8 damage.</div></li></ul>
+                </div>
+                <div class="monster-card">
+                    <h2 class="contact-heading">Manticore</h2>
+                    <div class="depth">Floors 16&ndash;23</div>
+                    <div class="desc">Winged leopard beast. Its scorpion tail pierces like a spear. Can fly.</div>
+                    <table class="stats">
+                        <tr><th>HP</th><th>ATK</th><th>AC</th><th>HIT</th></tr>
+                        <tr><td>70</td><td>[7,11]</td><td>8</td><td>7</td></tr>
+                    </table>
+                    
+                    
+                </div>
+                <div class="monster-card">
+                    <h2 class="contact-heading">Manjackal</h2>
+                    <div class="depth">Floors 17&ndash;24</div>
+                    <div class="desc">Jackal-headed worshipper of some long-forgotten deity.</div>
+                    <table class="stats">
+                        <tr><th>HP</th><th>ATK</th><th>AC</th><th>HIT</th></tr>
+                        <tr><td>60</td><td>[8,11]</td><td>9</td><td>11</td></tr>
+                    </table>
+                    
+                    
+                </div>
+                <div class="monster-card">
+                    <h2 class="contact-heading">Medusa</h2>
+                    <div class="depth">Floors 18&ndash;25</div>
+                    <div class="desc">Cursed sorceress. Warps flesh to stone with profane power.</div>
+                    <table class="stats">
+                        <tr><th>HP</th><th>ATK</th><th>AC</th><th>HIT</th></tr>
+                        <tr><td>30</td><td>[1,3]</td><td>5</td><td>9</td></tr>
+                    </table>
+                    
+                    <hr class="divider"/><ul class="abilities"><li><b class="ab-name">Petrify</b> <i class="ab-type">Ranged</i><div class="ab-line">Petrify.</div></li><li><b class="ab-name">Lewd Breath</b> <i class="ab-type">Area</i><div class="ab-line">Excites nearby monsters.</div></li></ul>
+                </div>
+                <div class="monster-card">
+                    <h2 class="contact-heading">Wild Lily</h2>
+                    <div class="depth">Floors 19&ndash;28</div>
+                    <div class="desc">A young, feral Lily.</div>
+                    <table class="stats">
+                        <tr><th>HP</th><th>ATK</th><th>AC</th><th>HIT</th></tr>
+                        <tr><td>110</td><td>[2,5]</td><td>12</td><td>11</td></tr>
+                    </table>
+                    
+                    <hr class="divider"/><ul class="abilities"><li><b class="ab-name">Hot Spit</b> <i class="ab-type">Ranged</i><div class="ab-line"><em class="fire">Fire.</em> Cannot evade.</div><div class="ab-line ab-dmg">6&ndash;9 damage.</div></li></ul>
+                </div>
+                <div class="monster-card">
+                    <h2 class="contact-heading">Pudding</h2>
+                    <div class="depth">Floors 21&ndash;28</div>
+                    <div class="desc">Tastes of cinnamon and toasted rice. <em class="red">Cannot naturally regenerate.</em></div>
+                    <table class="stats">
+                        <tr><th>HP</th><th>ATK</th><th>AC</th><th>HIT</th></tr>
+                        <tr><td>100</td><td>[7,10]</td><td>3</td><td>9</td></tr>
+                    </table>
+                    <div class="extra">No Regen</div>
+                    
+                </div>
+                <div class="monster-card">
+                    <h2 class="contact-heading">Igor</h2>
+                    <div class="depth">Floors 22&ndash;28</div>
+                    <div class="desc">An oily, mustached, muscle-demon. He's leaking...something. <em class="red">Hard to hit.</em></div>
+                    <table class="stats">
+                        <tr><th>HP</th><th>ATK</th><th>AC</th><th>HIT</th></tr>
+                        <tr><td>30</td><td>[14,19]</td><td>15</td><td>11</td></tr>
+                    </table>
+                    
+                    <hr class="divider"/><ul class="abilities"><li><b class="ab-name">Demiglaze</b> <i class="ab-type">Ranged</i><div class="ab-line"><em class="red">-8</em> to target's HIT.</div></li></ul>
+                </div>
+                <div class="monster-card">
+                    <h2 class="contact-heading">Protein Golem</h2>
+                    <div class="depth">Floors 22&ndash;28</div>
+                    <div class="desc">Made from iron and rare minerals. Feeds off protein. <em class="red">Cannot be transformed.</em> <em class="red">Cannot naturally regenerate.</em></div>
+                    <table class="stats">
+                        <tr><th>HP</th><th>ATK</th><th>AC</th><th>HIT</th></tr>
+                        <tr><td>330</td><td>[5,9]</td><td>10</td><td>10</td></tr>
+                    </table>
+                    <div class="extra">No Regen</div>
+                    
+                </div>
+                <div class="monster-card">
+                    <h2 class="contact-heading">Sphinx</h2>
+                    <div class="depth">Floors 23&ndash;28</div>
+                    <div class="desc">Colossal winged giantess. Buxom and beautiful.</div>
+                    <table class="stats">
+                        <tr><th>HP</th><th>ATK</th><th>AC</th><th>HIT</th></tr>
+                        <tr><td>120</td><td>[4,8]</td><td>12</td><td>11</td></tr>
+                    </table>
+                    
+                    <hr class="divider"/><ul class="abilities"><li><b class="ab-name">Breath of Sand</b> <i class="ab-type">Ranged</i><div class="ab-line">Blinding storm.</div><div class="ab-line ab-dmg">4&ndash;8 damage.</div></li></ul>
+                </div>
+                <div class="monster-card">
+                    <h2 class="contact-heading">Cerberus</h2>
+                    <div class="depth">Floors 25&ndash;28</div>
+                    <div class="desc">A three-headed hound from Hell.<em class="red"> Its movement is fast.</em></div>
+                    <table class="stats">
+                        <tr><th>HP</th><th>ATK</th><th>AC</th><th>HIT</th></tr>
+                        <tr><td>120</td><td>[4,7]</td><td>8</td><td>10</td></tr>
+                    </table>
+                    
+                    <hr class="divider"/><ul class="abilities"><li><b class="ab-name">Hell-bind</b> <i class="ab-type">Melee</i><div class="ab-line">Binds to you.</div></li><li><b class="ab-name">Triple Fang</b> <i class="ab-type">On hit</i><div class="ab-line">Three bites.</div></li></ul>
+                </div>
+                <div class="monster-card">
+                    <h2 class="contact-heading">Poison Lily</h2>
+                    <div class="depth">Floors 27&ndash;28</div>
+                    <div class="desc">A Monster Lily. Adept at poison arts.</div>
+                    <table class="stats">
+                        <tr><th>HP</th><th>ATK</th><th>AC</th><th>HIT</th></tr>
+                        <tr><td>110</td><td>[2,8]</td><td>12</td><td>11</td></tr>
+                    </table>
+                    
+                    <hr class="divider"/><ul class="abilities"><li><b class="ab-name">Poison Spit</b> <i class="ab-type">Ranged</i><div class="ab-line">Poison. Cannot evade.</div><div class="ab-line ab-dmg">Poison damage.</div></li></ul>
+                </div>
+                <div class="monster-card">
+                    <h2 class="contact-heading">Lilith</h2>
+                    <div class="depth">Unique</div>
+                    <div class="desc">Melonblood assassin. She's gone mad with lust. <em class="red">Cannot be transformed.</em></div>
+                    <table class="stats">
+                        <tr><th>HP</th><th>ATK</th><th>AC</th><th>HIT</th></tr>
+                        <tr><td>55</td><td>[4,8]</td><td>9</td><td>7</td></tr>
+                    </table>
+                    
+                    <hr class="divider"/><ul class="abilities"><li><b class="ab-name">Massage Egg</b> <i class="ab-type">Ranged</i><div class="ab-line ab-dmg">4&ndash;6 damage.</div></li><li><b class="ab-name">Blink</b> <i class="ab-type">Self</i><div class="ab-line">Teleport.</div></li></ul>
+                </div>
+                <div class="monster-card">
+                    <h2 class="contact-heading">Shamir</h2>
+                    <div class="depth">Unique</div>
+                    <div class="desc">A creeping creature of the earth. <em class="red">Cannot be transformed.</em></div>
+                    <table class="stats">
+                        <tr><th>HP</th><th>ATK</th><th>AC</th><th>HIT</th></tr>
+                        <tr><td>60</td><td>[4,7]</td><td>6</td><td>9</td></tr>
+                    </table>
+                    <div class="extra">Fast++ Regen</div>
+                    
+                </div>
+                <div class="monster-card">
+                    <h2 class="contact-heading">Amos King</h2>
+                    <div class="depth">Unique</div>
+                    <div class="desc">A rare feline-looking Melonblood. The master of teleportation. <em class="red">Cannot be transformed.</em></div>
+                    <table class="stats">
+                        <tr><th>HP</th><th>ATK</th><th>AC</th><th>HIT</th></tr>
+                        <tr><td>100</td><td>[5,8]</td><td>9</td><td>7</td></tr>
+                    </table>
+                    
+                    <hr class="divider"/><ul class="abilities"><li><b class="ab-name">Uterus Warp</b> <i class="ab-type">Melee</i><div class="ab-line">Something really bad.</div></li></ul>
+                </div>
+            </div>
+        </section>
+
+        <div class="spacer"></div>
+        <hr/>
+        
+        <div class="spacer"></div>
+    </div>
+    
+    <footer>
+        <p><span class="foot">
+            Follow us:
+            <a href="https://store.steampowered.com/app/4135810/Monster_Lily/" target="_blank" rel="noopener">Steam</a> |
+            <a href="mailto:kashaclub@protonmail.com">Email</a> |
+            <a href="https://discord.gg/PYGtR64hm7" target="_blank" rel="noopener">Discord</a>
+        </span></p>    
+        <p><span class="foot">Monster Lily&trade;&nbsp;game by Kasha Club. Copyright&copy; 2023-2026 Kasha Club. All Rights Reserved.</span></p>
+    </footer>
+</body>
+</html> 
