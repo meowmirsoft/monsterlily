@@ -54,6 +54,44 @@ a:hover {
     text-decoration: underline;
 }
 
+.enjoying-link {
+    color: #ff69b4;
+}
+
+/* a link to our own page inside running text, styled like the external ones */
+.inline-link {
+    color: #1E90FF;
+    font: inherit;
+    text-decoration: underline;
+}
+
+.pixel-art {
+    image-rendering: pixelated;
+    margin: 0;
+}
+
+/* a portrait with its text beside it, stacked on narrow screens */
+.contact-content.dialogue {
+    display: flex;
+    align-items: center;
+    gap: 1.5em;
+    padding-top: 1em;
+}
+
+.dialogue .pixel-art {
+    flex: none;
+}
+
+.dialogue-text {
+    text-align: left;
+}
+
+@media (max-width: 900px) {
+    .contact-content.dialogue {
+        flex-direction: column;
+    }
+}
+
 .story {
     color: #cccccc;
     margin: 0.1em auto;
@@ -122,6 +160,7 @@ hr {
     justify-content: center;
     margin: 0.15em auto;
     width: 80%;
+    max-width: 75em;
 }
 
 /* Ensure system/guide/contact sections have proper spacing and centering */
